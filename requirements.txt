@@ -1,0 +1,68 @@
+Functional requirements:
+1. User Management
+- Users can register an account (name, email, password, address, phone).
+- Users can log in / log out securely.
+- Admins can add, update, or delete users.
+
+2. Product (Flower) Management
+- Admin can add new flower products, including:
+- Name, description, price, stock quantity, image, and category.
+- Admin can edit or remove flower listings.
+- Products are displayed on the homepage and category pages.
+
+3. Product Browsing
+- Users can view all available flowers.
+- Users can filter or search by:
+- Flower name, type (e.g., bouquet, single stem), color, or price range.
+- Users can view details of each flower.
+
+4. Shopping Cart
+- Logged-in users can:
+- Add items to the cart.
+- Update quantity.
+- Remove items.
+- The system calculates total price dynamically using JavaScript.
+
+5. Checkout and Order Management
+- Users can proceed to checkout, providing delivery address and payment method.
+- Orders are saved to the database (PHP + MySQL).
+- Users can view their past orders.
+- Admin can view, confirm, or cancel orders.
+
+6. Contact and Feedback
+- Users can submit a contact form (name, email, message).
+- Admin can view feedback messages from customers.
+
+Non-functional requirements
+1. Performance
+- Pages should load within 3 seconds on average.
+- Database queries should be optimized to minimize response time.
+
+2. Usability
+- The interface should be simple, attractive, and responsive (using CSS + media queries).
+- The site should be easy to navigate with clear menus and categories.
+- Provide error messages and form validation (JavaScript).
+
+3. Reliability
+- The system should handle unexpected user actions gracefully.
+- Sessions should remain active until logout or timeout.
+
+4. Security
+- Passwords should be hashed before storage.
+- Protect against SQL Injection and Cross-Site Scripting (XSS).
+- Only admins can access admin pages.
+
+5. Maintainability
+- Code should be well-structured and commented.
+- Use separate files for HTML, CSS, JS, and PHP logic (MVC-style separation if possible).
+
+6. Scalability
+- The system should allow for more products or users without major changes.
+- The database should be normalized and ready for future expansion (e.g., adding flower categories or delivery tracking).
+
+7. Availability
+- The web app should be accessible 24/7 with minimal downtime (if hosted online).
+
+8. Compatibility
+- The site should work on major browsers (Chrome, Edge, Firefox, Safari).
+- Must be mobile-friendly and adjust layout based on device width.

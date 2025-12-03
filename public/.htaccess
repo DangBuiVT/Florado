@@ -1,0 +1,9 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule \.(css|js|jpe?g|gif|png|ico|svg|webp)$ - [L,NC]
+
+RewriteRule ^ index.php [QSA,L]
