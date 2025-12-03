@@ -85,7 +85,7 @@ The database includes seed data for testing purposes:
 ## 📂 Project Structure
 
 The key directories for the application are:
-
+```bash
 Individual_pj/
 ├── app/
 │   ├── models/
@@ -103,7 +103,7 @@ Individual_pj/
 ├── storage/
 ├── vendor/
 └── README.md
-
+```
 
 
 ---
