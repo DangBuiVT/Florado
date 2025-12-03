@@ -110,4 +110,4 @@ Individual_pj/
 
 ## 🤝 Contact
 
-Developed by: [YOUR NAME / TEAM NAME]
+Developed by: BUI VU THIEN DANG
